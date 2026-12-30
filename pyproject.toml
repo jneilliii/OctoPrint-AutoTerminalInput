@@ -1,0 +1,42 @@
+[build-system]
+requires = [
+    "setuptools>=68",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "OctoPrint-AutoTerminalInput"
+version = "0.2.0"
+description = "Automatically focuses the command input when switching to the Terminal tab."
+authors = [
+    { name = "jneilliii", email = "jneilliii+github@gmail.com" },
+]
+requires-python = ">=3.7,<4"
+dependencies = []
+dynamic = [
+    "license",
+]
+
+[project.entry-points."octoprint.plugin"]
+AutoTerminalInput = "octoprint_autoterminalinput"
+
+[project.urls]
+Homepage = "https://github.com/jneilliii/OctoPrint-AutoTerminalInput"
+
+[project.optional-dependencies]
+develop = [
+    "go-task-bin",
+]
+
+[project.readme]
+file = "README.md"
+content-type = "text/markdown"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = [
+    "octoprint_autoterminalinput",
+    "octoprint_autoterminalinput.*",
+]
